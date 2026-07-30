@@ -1,0 +1,1 @@
+FROM vinicius7m/docker-node-base:latest
